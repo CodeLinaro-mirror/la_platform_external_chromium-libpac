@@ -19,7 +19,7 @@ LOCAL_CFLAGS += \
   -Wno-unused-parameter \
 
 LOCAL_C_INCLUDES += $(LOCAL_PATH)/src \
-                    external/chromium_org/v8 \
+                    $(TARGET_OUT_HEADERS)/chromium_org \
                     external/chromium_org/src/v8 \
 
 # Depend on V8 from WebView
