@@ -574,7 +574,7 @@ TEST(ProxyResolverV8Test, B_132073833) {
 
 TEST(ProxyResolverV8Test, B_139806216) {
   ProxyResolverV8WithMockBindings resolver(new MockJSBindings());
-  int result = resolver.SetPacScript(SCRIPT(B_139806216_JS));
+  int result = resolver.SetPacScript(String16(B_139806216_JS));
   EXPECT_EQ(OK, result);
 
   // Execute FindProxyForURL().
